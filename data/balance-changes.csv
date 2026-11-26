@@ -1,4 +1,23 @@
 update,faction,item,change,type,source
+dev 1.68,Warden,Silverhand - Mk. IV,"Manoeuvrability back to pre-Update 64 values; reverse speed up (not to pre-Update 64 value); track disable chance 30% -> 25%; 68mm magazine 1 -> 2 (dev branch)",buff,https://www.foxholegame.com/post/update-68-dev-branch-released
+dev 1.68,Warden,Noble Widow MK. XIV,"68mm velocity bonus 75% -> 32.5%; top speed about +40%; fuel use 0.2625 -> 0.35 L/s; fuel 325 -> 350 L; track disable chance 20% -> 23% (dev branch)",change,https://www.foxholegame.com/post/update-68-dev-branch-released
+dev 1.68,Colonial,"85K-a ""Spatha""","Range 45 -> 40 m; added 20% velocity bonus; reload 4 -> 3.5 s; armour health about +27%; minimum armour health 30% -> 33% (dev branch)",change,https://www.foxholegame.com/post/update-68-dev-branch-released
+dev 1.68,Colonial,"86K-a ""Bardiche""",68mm magazine 3 -> 2 (dev branch),nerf,https://www.foxholegame.com/post/update-68-dev-branch-released
+dev 1.68,Warden,Flood Veilcleave Mk. X,"New anti-air battle tank: AA rocket launcher turret and a smaller forward cannon; no numbers given (dev branch)",change,https://www.foxholegame.com/post/devblog-update-68-engines-of-war
+dev 1.68,Colonial,"Lance-50 ""Lampades""","New anti-air battle tank: 68mm cannon and an AA rocket launcher; no numbers given (dev branch)",change,https://www.foxholegame.com/post/devblog-update-68-engines-of-war
+dev 1.68,Both,Battle and Super Tanks,"Lordscar and Talos engineer seats renamed Loader, with no mode selection (dev branch)",change,https://www.foxholegame.com/post/update-68-dev-branch-released
+dev 1.68,Colonial,Bolt of Zeus,"New single-use anti-tank RPG with an area explosion; no damage given (dev branch)",change,https://www.foxholegame.com/post/devblog-update-68-engines-of-war
+dev 1.68,Warden,"P-A-C ""Bastard"" Burst Launcher","New anti-tank RPG firing three White Ash rockets; no damage given (dev branch)",change,https://www.foxholegame.com/post/devblog-update-68-engines-of-war
+dev 1.68,Both,Manticore Mortar,"New neutral quad-barrel White Ash mortar; ammo still WIP (dev branch)",change,https://www.foxholegame.com/post/update-68-dev-branch-released
+dev 1.68,Both,Infantry Support Gun Overwatch Garrison,"New bunker (tiers 1-3) with a garrisoned Infantry Support Gun that engages vehicles (dev branch)",change,https://www.foxholegame.com/post/devblog-update-68-engines-of-war
+dev 1.68,Colonial,"Kb-12 ""Oracle""","New jammer motorcycle: disables enemy intel within 150 m, uses fuel while jamming (dev branch)",change,https://www.foxholegame.com/post/devblog-update-68-engines-of-war
+dev 1.68,Warden,Faden & Co. Augur Relay Bike,"New jammer motorcycle: disables enemy intel within 150 m, uses fuel while jamming (dev branch)",change,https://www.foxholegame.com/post/devblog-update-68-engines-of-war
+dev 1.68,Warden,Balfour Stockade 75mm,"Max effective range 37.5 -> 42.5 m; max ineffective range 42.5 -> 47.5 m (dev branch)",buff,https://www.foxholegame.com/post/update-68-dev-branch-released
+dev 1.68,Warden,Tulka I1.9 White Raven,"Reload 7.5 -> 5 s; collision tweaked to flip less on water (dev branch)",buff,https://www.foxholegame.com/post/update-68-dev-branch-released
+dev 1.68,Colonial,"Toxot-902 ""Blind Silver""",Damage to the tail affects handling less; no numbers given (dev branch),buff,https://www.foxholegame.com/post/update-68-dev-branch-released
+dev 1.68,Warden,Tulka S2 Wyvern,"Rocket damage 208 -> 220 with a small explosion radius; time between shots 0.8 -> 0.5 s; slightly less horizontal inaccuracy (dev branch)",buff,https://www.foxholegame.com/post/update-68-dev-branch-released
+dev 1.68,Both,Anti-Air Gun,"Time before accurate shots return to warning shots 60 -> 90 s; time between shots 3 -> 2.5 s (dev branch)",buff,https://www.foxholegame.com/post/update-68-dev-branch-released
+dev 1.68,Both,Light Submarines,"MG rotation 90 -> 100 degrees; MG horizontal leniency 10 -> 15; crush depth 20 -> 14 m; contacts below 14 m can't be pinged (dev branch)",change,https://www.foxholegame.com/post/update-68-dev-branch-released
 dev 1.68,Colonial,"AF-e ""Palaemon""","New light submarine: 6 torpedo tubes, 12.7mm MG, 200 L fuel (dev branch)",change,https://www.foxholegame.com/post/update-68-dev-branch-released
 dev 1.68,Warden,Hodari,"New light submarine: 6 torpedo tubes, 12.7mm MG, 250 L fuel, 125 Refined Materials (dev branch)",change,https://www.foxholegame.com/post/update-68-dev-branch-released
 dev 1.68,Colonial,"Type F - ""Abyss Trawler""","New light boat: sonar array, depth charge launcher; no ship-to-ship weapons (dev branch)",change,https://www.foxholegame.com/post/update-68-dev-branch-released

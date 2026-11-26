@@ -8,7 +8,7 @@ The goal is to answer one question with numbers instead of impressions: **is the
 
 > Unofficial fan project, not affiliated with Siege Camp. Foxhole and all item names are trademarks of Siege Camp.
 
-**Game version covered:** Update 67 (1.67.10.2) · **Data last verified:** 2026-11-17
+**Game version covered:** Update 67 (1.67.10.2) · **Data last verified:** 2026-11-26
 
 ---
 

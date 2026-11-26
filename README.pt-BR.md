@@ -8,7 +8,7 @@ O objetivo é responder com números, e não com impressão, à pergunta: **a as
 
 > Projeto de fãs, não oficial. Não tem relação com a Siege Camp. Foxhole e todos os nomes de itens são marcas da Siege Camp.
 
-**Versão do jogo coberta:** Update 67 (1.67.10.2) · **Última verificação dos dados:** 2026-11-17
+**Versão do jogo coberta:** Update 67 (1.67.10.2) · **Última verificação dos dados:** 2026-11-26
 
 ---
 

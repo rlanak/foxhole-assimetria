@@ -20,4 +20,8 @@ Dados das armas de campo em [`data/field-guns.csv`](../data/field-guns.csv).
 
 > A Storm Cannon (300 mm, até 1.000 m) e a Tempest Cannon RA-2 (300 mm sobre trilhos) aparecem no wiki sem facção definida. A atribuição de Huber e Thunderbolt segue a nomenclatura, porque as páginas consultadas não marcam a facção.
 
-Fontes: [Artillery](https://foxhole.wiki.gg/wiki/Artillery), [Field Guns](https://foxhole.wiki.gg/wiki/Field_Guns)
+## Update 68 dev branch (prévia, ainda não está no LIVE)
+
+O Balfour Stockade (Warden) ganha alcance: máximo efetivo 37,5 -> 42,5 m, máximo não efetivo 42,5 -> 47,5 m. Entram o Manticore Mortar neutro (quatro canos, White Ash) e o bunker Infantry Support Gun Overwatch Garrison, os dois sem números.
+
+Fontes: [Artillery](https://foxhole.wiki.gg/wiki/Artillery), [Field Guns](https://foxhole.wiki.gg/wiki/Field_Guns), [Update 68 dev branch](https://www.foxholegame.com/post/update-68-dev-branch-released)

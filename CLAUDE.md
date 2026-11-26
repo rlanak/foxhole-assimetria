@@ -8,7 +8,7 @@ An open, community-driven database comparing the two Foxhole factions, **Colonia
 
 It is an unofficial fan project, not affiliated with Siege Camp. Licence: CC BY-SA 4.0.
 
-**Game version currently covered:** Update 67 (1.67.10.2). **Data last verified:** 2026-11-17.
+**Game version currently covered:** Update 67 (1.67.10.2). **Data last verified:** 2026-11-26.
 
 ## Repository layout
 

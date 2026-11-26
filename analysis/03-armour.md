@@ -29,10 +29,43 @@ This is the biggest armour imbalance in the game. At the same cost (275 Steel, 3
 
 On the Colonial side, the Bardiche (12.7mm coaxial MG), Ranseur (12.7mm), Nemesis (quad grenade launcher), Scorpion (twin 12.7mm), Vulcan (flamethrower) and Lance-36 all carry anti-infantry weapons. Outside the tank list there are also the Actaeon and Vesta tankettes.
 
-Even so, the Warden trend is real: 10 of 19 Warden tanks carry an MG, flamethrower or grenade launcher, versus 6 of 17 Colonial tanks. The whole Gallagher line has MGs. The gap is widest at the top: the Flood Juggernaut has a flamethrower and the Predator two grenade launchers, while the Ares has no anti-infantry weapon at all.
+Even so, the Warden trend is real: 10 of 20 Warden tanks carry an MG, flamethrower or grenade launcher, versus 6 of 17 Colonial tanks. The whole Gallagher line has MGs. The gap is widest at the top: the Flood Juggernaut has a flamethrower and the Predator two grenade launchers, while the Ares has no anti-infantry weapon at all.
+
+## Community report: "Colonial tank lines can't kill infantry"
+
+A community report says Colonial tank lines can't kill infantry, so Warden infantry can fire Cutlers from trenches safely, while Colonial infantry firing Venoms from trenches get cut down by the Outlaw's MG. It adds that only three Warden tanks lack an anti-infantry weapon: the "HTD", the Silverhand and the Predator.
+
+| Claim | What the data says | Verdict |
+| --- | --- | --- |
+| Only 3 Warden tanks lack anti-infantry | 10 of 20 Warden tanks have none: King Gallant, King Jester, Devitt Mk. III, Devitt Ironhide, Devitt-Caine (mortar), Birdeater, Silverhand Mk. IV, Silverhand Lordscar, Noble Widow and Flood Stain | Contradicted |
+| The Predator has no anti-infantry | It carries 2 quad grenade launchers | Contradicted |
+| The "HTD" has no anti-infantry | The wiki lists no Warden heavy tank destroyer. The closest are the Noble Widow and the Lordscar (94.5mm), and neither has an MG | Partly true (if it means one of those) |
+| The Outlaw has an MG | 40mm long-barrel cannon + 7.92mm hull MG. The Brigand, Highwayman, Thornfall, Flood Mk. I and Chieftain also have an MG | Confirmed |
+| Colonial tanks can't kill infantry | 6 of 17 have an anti-infantry weapon: Bardiche, Ranseur, Nemesis, Scorpion, Vulcan, Lance-36 | Partly true |
+
+The core of the report holds: Wardens have more anti-infantry tanks (50% vs 35%), and their main line tanks (Gallagher line, Flood Mk. I) carry an MG. On the Colonial side, the Falchion, Spatha, Talos, Hasta and Ares carry only a cannon. The exaggeration is in the count: half of the Warden tanks have no MG, and the Predator has grenade launchers.
+
+Counterpoints, for impartiality:
+
+- **The Lance-36 MG is better than the Flood's.** It does 66–98 damage with +20% velocity, against 35–52 with -36% on the Flood Mk. I.
+- **The Warden MG tanks are lighter.** The Gallagher tanks have 2,950 HP (Thornfall 2,650). The Bardiche, which has a coaxial MG, has 4,000. Wardens pay for the MG with HP. That is a doctrine difference, not the same cost with a worse result.
+- **Trenches.** How much a trench protects against an MG versus a grenade or a mortar isn't on any public source used here, so the Cutler-versus-Venom scenario can't be checked with numbers. Colonials have arcing options (Nemesis grenades, Ballista 250mm) that suit trench targets; Wardens have the Thornfall and the Chieftain for the same job.
+
+On the dev branch, the Bardiche's 68mm magazine drops from 3 to 2. Its MG is unchanged.
 
 ## Update 68 dev branch (preview, not live)
 
-Tank engineer seats can switch between modes: forward (higher top speed, lower reverse speed), reverse (the opposite), turn (tighter turning radius), targeting (faster turret rotation) and overheat (lessens the effect of being tracked before the tank is immobilised). The mode system applies to both factions, and the patch notes give no numbers. If the size of the speed bonus doesn't depend on faction, the Flood's 15% road speed lead over the Lance-36 stays the same in relative terms.
+Tank engineer seats can switch between modes: forward (higher top speed, lower reverse speed), reverse (the opposite), turn (tighter turning radius), targeting (faster turret rotation) and overheat (lessens the effect of being tracked before the tank is immobilised). The mode system applies to both factions, and the patch notes give no numbers. If the size of the speed bonus doesn't depend on faction, the Flood's 15% road speed lead over the Lance-36 stays the same in relative terms. The notes limit the modes to battle and super tanks. The Lordscar and Talos get a "Loader" seat with no modes.
 
-Sources: [Tanks](https://foxhole.wiki.gg/wiki/Tanks), [Lance-36](https://foxhole.wiki.gg/wiki/Lance-36), [Flood Mk. I](https://foxhole.wiki.gg/wiki/Flood_Mk._I), [Ares](https://foxhole.wiki.gg/wiki/O-75b_%22Ares%22), [Predator](https://foxhole.wiki.gg/wiki/Cullen_Predator_Mk._III), [Update 68 dev branch](https://www.foxholegame.com/post/update-68-dev-branch-released)
+The notes were updated after this page's first preview. The tank changes:
+
+| Change | Colonial | Warden | Reading |
+| --- | --- | --- | --- |
+| Assault tank | Spatha: range 45 -> 40 m, +20% velocity, reload 4 -> 3.5 s, about +27% armour health | Silverhand Mk. IV: manoeuvrability back to pre-Update 64, 68mm magazine 1 -> 2, track disable 30% -> 25% | Both buffed |
+| 68mm magazine | Bardiche 3 -> 2 | Silverhand 1 -> 2 | Both end at 2 |
+| Tank destroyer | — | Noble Widow: velocity bonus 75% -> 32.5%, top speed about +40%, more fuel use | Trades penetration for mobility |
+| New AA battle tank | Lance-50 "Lampades": 68mm + AA rockets | Flood Veilcleave Mk. X: small cannon + AA rockets | Mirrored, no numbers yet |
+
+The update also adds one anti-tank RPG per side: the Bolt of Zeus (Colonial, single use, area explosion) and the P-A-C "Bastard" Burst Launcher (Warden, three White Ash rockets). Neither has published damage numbers.
+
+Sources: [Tanks](https://foxhole.wiki.gg/wiki/Tanks), [Lance-36](https://foxhole.wiki.gg/wiki/Lance-36), [Flood Mk. I](https://foxhole.wiki.gg/wiki/Flood_Mk._I), [Ares](https://foxhole.wiki.gg/wiki/O-75b_%22Ares%22), [Predator](https://foxhole.wiki.gg/wiki/Cullen_Predator_Mk._III), [Update 68 dev branch](https://www.foxholegame.com/post/update-68-dev-branch-released), [Devblog: Update 68](https://www.foxholegame.com/post/devblog-update-68-engines-of-war)

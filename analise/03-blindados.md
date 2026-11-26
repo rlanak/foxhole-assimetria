@@ -29,10 +29,43 @@ São mais parecidos do que a fama sugere. Têm o mesmo custo (50 aço, 30 AM III
 
 Do lado Colonial, têm arma contra infantaria o Bardiche (metralhadora coaxial 12,7 mm), o Ranseur (12,7 mm), o Nemesis (lança-granadas quádruplo), o Scorpion (duas 12,7 mm), o Vulcan (lança-chamas) e o Lance-36. Fora dos tanques há as tankettes Actaeon e Vesta.
 
-Mesmo assim, a tendência Warden é real: 10 dos 19 tanques Warden têm metralhadora, lança-chamas ou lança-granadas, contra 6 dos 17 Colonials. Toda a linha Gallagher leva metralhadora. No topo a diferença é maior: o Flood Juggernaut tem lança-chamas e o Predator tem dois lança-granadas, enquanto o Ares não tem nenhuma arma anti-infantaria.
+Mesmo assim, a tendência Warden é real: 10 dos 20 tanques Warden têm metralhadora, lança-chamas ou lança-granadas, contra 6 dos 17 Colonials. Toda a linha Gallagher leva metralhadora. No topo a diferença é maior: o Flood Juggernaut tem lança-chamas e o Predator tem dois lança-granadas, enquanto o Ares não tem nenhuma arma anti-infantaria.
+
+## Relato da comunidade: "linha de tank Colonial não mata infantaria"
+
+Um relato da comunidade diz que a linha de tank Colonial não consegue matar infantaria, então a infantaria Warden pode atirar de Cutler de dentro das trincheiras sem risco, enquanto a infantaria Colonial que atira de Venom da trincheira é morta pela metralhadora do Outlaw. Diz também que só três tanques Warden não têm arma anti-infantaria: o "HTD", o Silverhand e o Predator.
+
+| Afirmação | O que os dados dizem | Veredito |
+| --- | --- | --- |
+| Só 3 tanques Warden não têm anti-infantaria | 10 dos 20 tanques Warden não têm: King Gallant, King Jester, Devitt Mk. III, Devitt Ironhide, Devitt-Caine (morteiro), Birdeater, Silverhand Mk. IV, Silverhand Lordscar, Noble Widow e Flood Stain | Contrariado |
+| O Predator não tem anti-infantaria | Ele leva 2 lança-granadas quádruplos | Contrariado |
+| O "HTD" não tem anti-infantaria | O wiki não lista caça-tanque pesado Warden. Os mais próximos são o Noble Widow e o Lordscar (94,5 mm), e nenhum dos dois tem metralhadora | Parcialmente verdadeiro (se for um desses) |
+| O Outlaw tem metralhadora | Canhão 40 mm de cano longo + metralhadora de casco 7,92 mm. Brigand, Highwayman, Thornfall, Flood Mk. I e Chieftain também têm | Confirmado |
+| Tanque Colonial não mata infantaria | 6 dos 17 têm arma anti-infantaria: Bardiche, Ranseur, Nemesis, Scorpion, Vulcan, Lance-36 | Parcialmente verdadeiro |
+
+O centro do relato se sustenta: os Wardens têm mais tanques anti-infantaria (50% contra 35%), e os tanques principais da linha deles (linha Gallagher, Flood Mk. I) têm metralhadora. Do lado Colonial, Falchion, Spatha, Talos, Hasta e Ares levam só canhão. O exagero está na contagem: metade dos tanques Warden não tem metralhadora, e o Predator tem lança-granadas.
+
+Contrapontos, por imparcialidade:
+
+- **A metralhadora do Lance-36 é melhor que a do Flood.** Ela dá 66–98 de dano com +20% de velocidade, contra 35–52 com -36% no Flood Mk. I.
+- **Os tanques Warden com metralhadora são mais leves.** Os Gallagher têm 2.950 HP (Thornfall 2.650). O Bardiche, que tem metralhadora coaxial, tem 4.000. O Warden paga a metralhadora com vida. É diferença de doutrina, não mesmo custo com resultado pior.
+- **Trincheiras.** Quanto uma trincheira protege contra metralhadora, granada ou morteiro não está em nenhuma fonte pública usada aqui, então o cenário Cutler × Venom não dá para conferir com números. Os Colonials têm opções de tiro curvo (granadas do Nemesis, 250 mm do Ballista) que servem contra trincheira; os Wardens têm o Thornfall e o Chieftain para o mesmo papel.
+
+Na dev branch, o carregador do 68 mm do Bardiche cai de 3 para 2. A metralhadora dele não muda.
 
 ## Update 68 dev branch (prévia, ainda não está no LIVE)
 
-O assento do engenheiro dos tanques pode alternar entre modos: frente (mais velocidade máxima, menos ré), ré (o contrário), curva (raio de curva menor), mira (torre gira mais rápido) e superaquecimento (reduz o efeito de ter a esteira danificada antes de o tanque ficar imobilizado). O sistema vale para as duas facções e as notas do patch não dão números. Se o tamanho do bônus de velocidade não depender da facção, a vantagem de 15% do Flood sobre o Lance-36 na estrada continua igual em termos relativos.
+O assento do engenheiro dos tanques pode alternar entre modos: frente (mais velocidade máxima, menos ré), ré (o contrário), curva (raio de curva menor), mira (torre gira mais rápido) e superaquecimento (reduz o efeito de ter a esteira danificada antes de o tanque ficar imobilizado). O sistema vale para as duas facções e as notas do patch não dão números. Se o tamanho do bônus de velocidade não depender da facção, a vantagem de 15% do Flood sobre o Lance-36 na estrada continua igual em termos relativos. As notas limitam os modos aos tanques de batalha e super tanques. O Lordscar e o Talos ganham um assento "Loader" sem modos.
 
-Fontes: [Tanks](https://foxhole.wiki.gg/wiki/Tanks), [Lance-36](https://foxhole.wiki.gg/wiki/Lance-36), [Flood Mk. I](https://foxhole.wiki.gg/wiki/Flood_Mk._I), [Ares](https://foxhole.wiki.gg/wiki/O-75b_%22Ares%22), [Predator](https://foxhole.wiki.gg/wiki/Cullen_Predator_Mk._III), [Update 68 dev branch](https://www.foxholegame.com/post/update-68-dev-branch-released)
+As notas foram atualizadas depois da primeira prévia desta página. As mudanças nos tanques:
+
+| Mudança | Colonial | Warden | Leitura |
+| --- | --- | --- | --- |
+| Tanque de assalto | Spatha: alcance 45 -> 40 m, +20% de velocidade, recarga 4 -> 3,5 s, cerca de +27% de vida da armadura | Silverhand Mk. IV: manobrabilidade volta ao pré-Update 64, carregador do 68 mm 1 -> 2, chance de esteira 30% -> 25% | Os dois melhoram |
+| Carregador 68 mm | Bardiche 3 -> 2 | Silverhand 1 -> 2 | Os dois ficam com 2 |
+| Caça-tanque | — | Noble Widow: bônus de velocidade 75% -> 32,5%, velocidade máxima cerca de +40%, mais consumo | Troca penetração por mobilidade |
+| Novo tanque de batalha AA | Lance-50 "Lampades": 68 mm + foguetes AA | Flood Veilcleave Mk. X: canhão pequeno + foguetes AA | Espelhado, ainda sem números |
+
+O update também traz um RPG anti-tanque para cada lado: o Bolt of Zeus (Colonial, uso único, explosão em área) e o P-A-C "Bastard" Burst Launcher (Warden, três foguetes White Ash). Nenhum dos dois tem dano publicado.
+
+Fontes: [Tanks](https://foxhole.wiki.gg/wiki/Tanks), [Lance-36](https://foxhole.wiki.gg/wiki/Lance-36), [Flood Mk. I](https://foxhole.wiki.gg/wiki/Flood_Mk._I), [Ares](https://foxhole.wiki.gg/wiki/O-75b_%22Ares%22), [Predator](https://foxhole.wiki.gg/wiki/Cullen_Predator_Mk._III), [Update 68 dev branch](https://www.foxholegame.com/post/update-68-dev-branch-released), [Devblog: Update 68](https://www.foxholegame.com/post/devblog-update-68-engines-of-war)
