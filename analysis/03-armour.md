@@ -53,6 +53,23 @@ Counterpoints, for impartiality:
 
 On the dev branch, the Bardiche's 68mm magazine drops from 3 to 2. Its MG is unchanged.
 
+## Community report: "Colonial tanks are supercharged"
+
+A Warden player's comment lists Colonial advantages to argue there is no Warden bias. Checked against the data:
+
+| Claim | What the data says | Verdict |
+| --- | --- | --- |
+| 40 m Talos | It was 40 m until Update 67, which cut it to 37.5 m | Outdated |
+| 45 m Spatha | True on live. The dev branch cuts it to 40 m but adds +20% velocity and a 3.5 s reload | True today, changing |
+| Stygian Bolt at 42.5 m (ineffective up to 47.5) | Those are the dev branch numbers for the **Balfour Stockade** (Warden) range buff. The Stygian Bolt's range isn't in our data | Unverified; numbers belong to the Warden gun |
+| 3-round Bardiche with more HP than Warden tanks | 3-round magazine true on live (dev branch: 2). 4,000 HP vs 3,100 for the Silverhand. Its armour isn't in our data | HP and magazine confirmed, armour unknown |
+| "50 meter EAT" | Item not identified and not in our data | Unknown |
+| Harpy perfect against logistics vehicles | Quad 14.5mm AT rifles (187–281). There is no data on damage to logistics vehicles | Opinion, not checkable |
+| Ares at release "killed anything" | Release-day stats aren't in our data | Not checkable |
+| The 120mm dies easily to the Harbinger | The Koronides is Light Armoured with 1,000 HP. The Harbinger's 14.5mm cannon does 225–337 AT damage | Plausible; no damage-vs-armour-type figure to confirm |
+
+What holds: Colonial tanks have more HP in almost every class (see the table at the top). That has been this page's main finding, so the comment supports it. What doesn't: two of the range numbers are outdated or belong to a Warden gun. The comment leaves out the Warden advantages measured here: the Predator (+30% HP, +44% speed over the Ares at the same cost), more speed, and more anti-infantry tanks.
+
 ## Update 68 dev branch (preview, not live)
 
 Tank engineer seats can switch between modes: forward (higher top speed, lower reverse speed), reverse (the opposite), turn (tighter turning radius), targeting (faster turret rotation) and overheat (lessens the effect of being tracked before the tank is immobilised). The mode system applies to both factions, and the patch notes give no numbers. If the size of the speed bonus doesn't depend on faction, the Flood's 15% road speed lead over the Lance-36 stays the same in relative terms. The notes limit the modes to battle and super tanks. The Lordscar and Talos get a "Loader" seat with no modes.

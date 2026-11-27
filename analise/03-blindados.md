@@ -53,6 +53,23 @@ Contrapontos, por imparcialidade:
 
 Na dev branch, o carregador do 68 mm do Bardiche cai de 3 para 2. A metralhadora dele não muda.
 
+## Relato da comunidade: "os tanques Colonial são turbinados"
+
+Um comentário de um jogador Warden lista vantagens Colonial para argumentar que não há viés Warden. Conferido com os dados:
+
+| Afirmação | O que os dados dizem | Veredito |
+| --- | --- | --- |
+| Talos com 40 m | Era 40 m até o Update 67, que reduziu para 37,5 m | Desatualizado |
+| Spatha com 45 m | Verdade no LIVE. A dev branch reduz para 40 m, mas dá +20% de velocidade e recarga de 3,5 s | Verdade hoje, vai mudar |
+| Stygian Bolt com 42,5 m (não efetivo até 47,5) | Esses são os números da dev branch para o aumento de alcance do **Balfour Stockade** (Warden). O alcance do Stygian Bolt não está nos nossos dados | Não verificado; os números são da arma Warden |
+| Bardiche de 3 tiros com mais vida que os tanques Warden | Carregador de 3 é verdade no LIVE (dev branch: 2). 4.000 HP contra 3.100 do Silverhand. A armadura dele não está nos nossos dados | Vida e carregador confirmados, armadura desconhecida |
+| "EAT de 50 metros" | Item não identificado e fora dos nossos dados | Desconhecido |
+| Harpy perfeito contra veículos de logística | Quatro fuzis AT 14,5 mm (187–281). Não há dados de dano contra veículos de logística | Opinião, não dá para conferir |
+| Ares no lançamento "matava tudo" | Os números da época do lançamento não estão nos nossos dados | Não dá para conferir |
+| O 120 mm morre fácil para o Harbinger | O Koronides é Light Armoured com 1.000 HP. O canhão 14,5 mm do Harbinger dá 225–337 de dano AT | Plausível; sem número de dano por tipo de armadura para confirmar |
+
+O que se sustenta: os tanques Colonial têm mais vida em quase todas as classes (veja a tabela no topo). Essa já é a principal conclusão desta página, então o comentário a confirma. O que não se sustenta: dois dos números de alcance estão desatualizados ou são de uma arma Warden. O comentário deixa de fora as vantagens Warden medidas aqui: o Predator (+30% de vida e +44% de velocidade sobre o Ares pelo mesmo custo), mais velocidade e mais tanques anti-infantaria.
+
 ## Update 68 dev branch (prévia, ainda não está no LIVE)
 
 O assento do engenheiro dos tanques pode alternar entre modos: frente (mais velocidade máxima, menos ré), ré (o contrário), curva (raio de curva menor), mira (torre gira mais rápido) e superaquecimento (reduz o efeito de ter a esteira danificada antes de o tanque ficar imobilizado). O sistema vale para as duas facções e as notas do patch não dão números. Se o tamanho do bônus de velocidade não depender da facção, a vantagem de 15% do Flood sobre o Lance-36 na estrada continua igual em termos relativos. As notas limitam os modos aos tanques de batalha e super tanques. O Lordscar e o Talos ganham um assento "Loader" sem modos.
